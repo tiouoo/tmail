@@ -7,9 +7,9 @@
     "node": ">=24"
   },
   "scripts": {
-    "dev": "npm run frontend:dev",
+    "dev": "pnpm run frontend:dev",
     "frontend:dev": "vite --config src/frontend/vite.config.js",
-    "worker:dev": "npm run build && wrangler dev --config wrangler.dev.jsonc",
+    "worker:dev": "pnpm run build && wrangler dev --config wrangler.dev.jsonc",
     "build": "vite build --config src/frontend/vite.config.js",
     "db:init": "node --env-file-if-exists=.env src/scripts/migrate.js",
     "deploy": "wrangler deploy --keep-vars",
